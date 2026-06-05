@@ -1,6 +1,6 @@
 ### Welcome!
 
-I am **Shivvrat Arya (Shiv)**, an **Assistant Professor of Computer Science at the New Jersey Institute of Technology (NJIT)**.
+I am **Dr. Shivvrat Arya**, an **Assistant Professor of Computer Science at the New Jersey Institute of Technology (NJIT)**.
 
 My research focuses on **Artificial Intelligence and Machine Learning**, with emphasis on:
 
@@ -26,3 +26,4 @@ Some highlights of my research contributions include:
 🤝 I am also open to **collaborations** in AI, ML, and their applications in vision and language.
 
 🔗 Learn more about my research: [shivvrat.github.io](https://shivvrat.github.io/)
+🔗 Learn more about [ARIA Research Lab at NJIT](https://aria-research-lab.github.io/)
