@@ -26,4 +26,5 @@ Some highlights of my research contributions include:
 🤝 I am also open to **collaborations** in AI, ML, and their applications in vision and language.
 
 🔗 Learn more about my research: [shivvrat.github.io](https://shivvrat.github.io/)
+
 🔗 Learn more about [ARIA Research Lab at NJIT](https://aria-research-lab.github.io/)
