@@ -26,11 +26,11 @@ The overarching goal of my work is to build **transparent, trustworthy AI system
 <!-- BEGIN GENERATED: news (arya-academic-hub sync; edit arya-academic-data, not this block) -->
 #### Recent news
 
+- **Dec 2026** — Our paper, “[Learning to Sample from Power Distributions for Amortized MPE Inference in Probabilistic Graphical Models](https://openreview.net/forum?id=atUcqgANfG),” has been accepted for publication in the Fifteenth International Conference on Learning Representations (ICLR 2027; ~24% acceptance rate).
 - **Dec 2026** — Our paper, “[Learning to Bound: Monotonic, Calibrated Neural Upper Bounds for MPE Inference](https://arxiv.org/abs/2610.39305),” has been accepted for publication in the 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027, Main Technical Track; 13.2% acceptance rate).
 - **Nov 2026** — Our paper, “[LEAP: Learning Evolutionary Advantage Policies for Fixation Maximization via Deep Reinforcement Learning](https://doi.org/10.1145/3799682.3840796),” has been published in the Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM 2026).
 - **Oct 2026** — Recognized as a **[Top Reviewer](https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-reviewer)** for **NeurIPS 2026**!
 - **Sep 2026** — Our paper, “[Neural Dual Bounds: Valid-by-Construction JGLP Warm-Starts for MAP and Constrained MAP](https://openreview.net/forum?id=fdwZvjybdN),” has been accepted for publication in Advances in Neural Information Processing Systems (NeurIPS 2026) as a **Spotlight Presentation** (top 1% of papers).
-- **Jul 2026** — Recognized as a **[Silver Reviewer](https://icml.cc/Conferences/2026/ProgramCommittee#silver)** for **ICML 2026**!
 
 [All news](https://shivvrat.github.io/allnews.html)
 <!-- END GENERATED: news -->
